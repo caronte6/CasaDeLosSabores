@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+      @layer custom {
+        .bd-placeholder-img {
+          user-select: none;
+          font-size: 0.875rem;
+          display: block;
+        }
+        .bd-placeholder-img {
+          user-select: none;
+          text-anchor: middle;
+          font-size: 1.125rem;
+        }
+      }
+    </style>
+    <title>Bootstrap Example</title>
+  </head>
+    <body class="p-3 m-0 border-0 bd-example">
+    <!-- Example Code Start-->
+    <div   ><!--[!code highlight]-->
+      <div class="d-flex justify-content-between align-items-center">
+        <h5 class="mb-0">Three at a time</h5>
+        <div>
+          <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselMultiple" data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem;">
+            <span class="carousel-icon-prev" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselMultiple" data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem;">
+            <span class="carousel-icon-next" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+      
+      <article class="carousel-inner carousel" id="carouselMultiple" style="--bs-carousel-items: 3"  >
+        <article class="carousel-item"><p>hola1</p></article>
+        <article class="carousel-item"><p>hola2</p></article>
+        <article class="carousel-item"><p>hola3</p></article>
+        <article class="carousel-item"><p>hola4</p></article>
+        <article class="carousel-item"><p>hola5</p></article>
+        <article class="carousel-item"><p>hola6</p></article>
+        <article class="carousel-item"><p>hola7</p></article>
+      </article>
+
+    </div>
+    <!-- Example Code End -->
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+  </body>
+</html>
