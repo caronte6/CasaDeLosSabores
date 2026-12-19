@@ -1,14 +1,17 @@
 :root{
-    --color1 : #f00b0b;
+    --color1 : #d80a0a;
     --color2 : #f1a921;
     --color3 : #b1b1b1;
     --color4 : #2e2e2e;
     --color5 : #fff;
+    --color6 : #184b1b;
+    --colorDeIconos: #3e83dd;
 }
 
 *{margin: 0px;}
 body{background-color: var(--color5) ; color: var(--color4);}
 header{width: 100%;}
+a{text-decoration: none;}
 ul{
     list-style: none; margin: 0px; padding: 0px; padding-left: 0px;
 }
@@ -17,11 +20,12 @@ nav{
     background: var(--color1);
     display: flex; flex-direction: row;
     justify-content: space-between;
-    
 }
 nav > ul, nav{
     display: flex; flex-direction: row; align-items: center;
 }
+nav >ul>li>a{color: var(--colorDeIconos);}
+
 nav > ul > li{margin: 0px 40px 0px 40px; font-size: 30px;}
 nav > figure > img{ width: 190px; height: 90px; padding: 0px 40px; box-sizing: content-box;}
 /*header >section {margin: 0px;}*/
@@ -56,12 +60,23 @@ section.cronograma ul{text-align: center; font-size: 11px;
 
 main{
     display: flex; flex-direction: row; align-items: start;
-    justify-content: left;
     overflow-block: clip;
     box-sizing: content-box;
     height: 900px;
     width: 100vw;
 }
+.juntarContenidoAIzquierda{justify-content: left;}
+main.nosotros{
+    justify-content: center;
+    height: 83vh; padding: 30vh 0vh;
+    box-sizing: border-box;
+    overflow-block: auto;
+    
+}
+main.nosotros > *{
+    margin: 0px 30px;
+}
+main.nosotros > hr{width: 1px;height: 100%; background-color: var(--color4);}
 p{width: inherit;}
 span{
     
@@ -78,8 +93,19 @@ em{font-size: 9px;}
     margin: 2vw 0vw 0vw 3vw;
     padding: 0vw 0vw 9vw 0vw;
 }
-.contenidoCompleto > h2{text-align: center;}
 
+.contenidoCompleto > h2{text-align: center;}
+main.nosotros > section{ justify-content: center; text-align: center;}
+main.nosotros p{text-align: start;}
+main.nosotros h1, main.nosotros h2{font-size: 40px;}
+.botonLink{
+
+    background-color: var(--color6);
+    padding: 15px 20px; border-radius: 25px;
+    font-size: 18px; 
+    color: #f1a921;
+    
+}
 
 .cajaScroll-y{
     overflow-y: scroll;
@@ -106,3 +132,35 @@ article > p {font-size: 18px; color: var(--color4);}
 
 figure{
     box-sizing: border-box;padding: 0px 50px;}
+aside{
+    width: 700px;
+    padding: 20px; margin: 0px auto;
+    border-radius: 17px;
+    background-color: var(--color3);
+
+}
+aside a{text-decoration: underline;}
+aside h2{font-size: 16px; text-align: center;}
+
+footer{
+    height: 90px;
+    background-color: var(--color1);
+    font-size: 20px;
+    align-items: center;
+    display: flex; flex-direction: row;
+    justify-content: space-evenly;
+    
+}
+
+footer ul{ 
+    display: flex; flex-direction: row;
+    gap: 20px;
+}
+footer hr{ width: 1px;height: inherit; background-color: var(--color4);}
+footer aside{
+    width: auto;
+    font-size: 9px;
+    margin: 0px 0px;
+    background-color: transparent;
+    }
+footer h3{ font-size: 10px;}
